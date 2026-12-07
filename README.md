@@ -1,4 +1,4 @@
-# Lindsay Gaudinier — Resume & Portfolio (`hello`)
+# Lindsay Gaudinier — Resume & Portfolio
 
 A lightweight, accessible, single-file HTML5 and CSS3 personal resume and portfolio website hosted on GitHub Pages with zero external dependencies.
 
