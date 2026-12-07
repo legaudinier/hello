@@ -2,7 +2,7 @@
 
 A lightweight, accessible, single-file HTML5 and CSS3 personal resume and portfolio website hosted on GitHub Pages with zero external dependencies.
 
-🔗 **Live Site:** [legaudinier.github.io/hello](https://github.io)
+🔗 **Live Site:** [legaudinier.github.io/hello](https://legaudinier.github.io/hello/)
 
 ## ✨ Features
 
@@ -17,12 +17,12 @@ A lightweight, accessible, single-file HTML5 and CSS3 personal resume and portfo
 
 ## 📑 Sections Included
 
-- **Header & Contact:** Quick links to email, [GitHub](https://github.com), and [LinkedIn](https://linkedin.com), plus section jump links.
+- **Header & Contact:** Quick links to email, [GitHub](https://github.com/legaudinier), and [LinkedIn](https://www.linkedin.com/in/lindsaygaudinier/), plus section jump links.
 - **Experience:** Career history spanning Technical Lead & Staff Software Engineer at Premier Inc., Senior Software Engineer at Medpricer / Conductiv, and Fullstack Software Engineer at Hook 42.
 - **Skills:** Categorized technical stack across Languages, Frameworks & Libraries, Architecture & Practices, and Tools & Cloud.
 - **Education:** B.A. in History (*cum laude*, with Distinction) from UC Santa Barbara and Computer Science coursework at Chabot College.
 - **Presentations & Speaking:** Conference talks from GovCon, Stanford Drupal Camp, BadCamp, and Drupal North with links to slides, recordings, and code repositories.
-- **Community & Personal:** Volunteer leadership, personal projects ([Data Visualization](https://github.com) and [Swim Workout Generator](https://github.com)), and U.S. Masters Swimming achievements.
+- **Community & Personal:** Volunteer leadership, personal projects ([Data Visualization](https://legaudinier.github.io/data-visualization/) and [Swim Workout Generator](https://legaudinier.github.io/swimWorkouts/)), and U.S. Masters Swimming achievements.
 
 ```
 
