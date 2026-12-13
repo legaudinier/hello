@@ -23,5 +23,3 @@ A lightweight, accessible, single-file HTML5 and CSS3 personal resume and portfo
 - **Education:** B.A. in History (*cum laude*, with Distinction) from UC Santa Barbara and Computer Science coursework at Chabot College.
 - **Presentations & Speaking:** Conference talks from GovCon, Stanford Drupal Camp, BadCamp, and Drupal North with links to slides, recordings, and code repositories.
 - **Community & Personal:** Volunteer leadership, personal projects ([Data Visualization](https://legaudinier.github.io/data-visualization/) and [Swim Workout Generator](https://legaudinier.github.io/swimWorkouts/)), and U.S. Masters Swimming achievements.
-
-```
