@@ -2,9 +2,9 @@
 
 A lightweight, accessible, single-file HTML5 and CSS3 personal resume and portfolio website hosted on GitHub Pages with zero external dependencies.
 
-🔗 **Live Site:** [legaudinier.github.io/hello](https://legaudinier.github.io/hello/)
+**Live Site:** [legaudinier.github.io/hello](https://legaudinier.github.io/hello/)
 
-## ✨ Features
+## Features
 
 - **Zero Dependencies:** Built entirely with semantic HTML5 and modern CSS3—no frameworks, bundlers, or external stylesheets required.
 - **Accessibility First (WCAG AA):**
@@ -15,7 +15,7 @@ A lightweight, accessible, single-file HTML5 and CSS3 personal resume and portfo
 - **Self-Contained Assets:** Uses an inline SVG data-URI favicon (`LG`) so the entire page loads in a single HTTP request.
 - **Print- & Mobile-Ready:** Responsive layout designed for both screen reading and clean resume printing.
 
-## 📑 Sections Included
+## Sections Included
 
 - **Header & Contact:** Quick links to email, [GitHub](https://github.com/legaudinier), and [LinkedIn](https://www.linkedin.com/in/lindsaygaudinier/), plus section jump links.
 - **Experience:** Career history spanning Technical Lead & Staff Software Engineer at Premier Inc., Senior Software Engineer at Medpricer / Conductiv, and Fullstack Software Engineer at Hook 42.
@@ -26,6 +26,6 @@ A lightweight, accessible, single-file HTML5 and CSS3 personal resume and portfo
 
 ```
 
-## 📄 License
+## License
 
 © 2026 Lindsay Gaudinier. Built with semantic HTML5 and CSS.
