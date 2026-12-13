@@ -25,7 +25,3 @@ A lightweight, accessible, single-file HTML5 and CSS3 personal resume and portfo
 - **Community & Personal:** Volunteer leadership, personal projects ([Data Visualization](https://legaudinier.github.io/data-visualization/) and [Swim Workout Generator](https://legaudinier.github.io/swimWorkouts/)), and U.S. Masters Swimming achievements.
 
 ```
-
-## License
-
-© 2026 Lindsay Gaudinier. Built with semantic HTML5 and CSS.
